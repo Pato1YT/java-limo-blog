@@ -1,3 +1,5 @@
+# java-limo-blog
+Blog oficial del Club de Programación Java-Limo++ del ITSH
 # Blog Java-Limo++
 
 Blog oficial del Club de Programación Java-Limo++ del Instituto Tecnológico Superior de Huetamo (ITSH).
@@ -19,43 +21,50 @@ Plataforma web del club que incluye:
 |------|-----------|
 | Frontend | Next.js 16 + Tailwind CSS |
 | Backend | Django 4.2 + Django REST Framework |
-| Base de datos | PostgreSQL |
+| Base de datos | PostgreSQL 16 |
+| Contenedores | Docker + Docker Compose |
 | Despliegue frontend | Vercel |
 | Despliegue backend | Render |
 
 ## Estructura del proyecto
+
+```
 java-limo-blog/
-
-├── backend/       # Django REST Framework
-
-└── frontend/      # Next.js 16
-
-## Instalación local
-
-### Backend
-
-```bash
-cd backend
-python -m venv venv
-venv\Scripts\activate        # Windows
-pip install -r requirements.txt
-cp .env.example .env         # configura tus variables
-python manage.py migrate
-python manage.py runserver
+├── backend/            # Django REST Framework
+├── frontend/           # Next.js 16
+├── docker-compose.yml
+├── .env.example
+└── README.md
 ```
 
-### Frontend
+## Requisitos
+
+- Docker Desktop instalado y corriendo
+
+## Instalación
 
 ```bash
-cd frontend
-npm install
-cp .env.local.example .env.local   # configura tus variables
-npm run dev
+git clone https://github.com/TU_USUARIO/java-limo-blog.git
+cd java-limo-blog
+cp .env.example .env
 ```
+
+Completa las variables en el archivo `.env` y luego:
+
+```bash
+docker compose up --build
+```
+
+Servicios disponibles:
+- Frontend
+- Backend API
+- Admin Django
 
 ## Variables de entorno
 
-### Backend (`backend/.env`)
+Copia `.env.example` a `.env` y completa los valores:
+
+```env
 SECRET_KEY=
 DEBUG=
 DB_NAME=
@@ -63,9 +72,9 @@ DB_USER=
 DB_PASSWORD=
 DB_HOST=
 DB_PORT=
-
-### Frontend (`frontend/.env.local`)
 NEXT_PUBLIC_API_URL=
+```
 
 ## Equipo
+
 Club de Programación Java-Limo++ — ITSH
