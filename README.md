@@ -44,7 +44,7 @@ java-limo-blog/
 ## Instalación
 
 ```bash
-git clone https://github.com/TU_USUARIO/java-limo-blog.git
+git clone https://github.com/Pato1YT/java-limo-blog.git
 cd java-limo-blog
 cp .env.example .env
 ```
